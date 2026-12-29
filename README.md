@@ -36,3 +36,45 @@ The goal is not just solving individual problems, but building the intuition nee
 - Language: C++
 - Primary platforms: Codeforces, USACO
 - Focus: Developing strong fundamentals in algorithms and competitive problem solving
+
+## Problem Type Examples
+
+### Complete Search — Recursive / Backtracking
+
+[Subsets](leetcode/subsets.cpp) · [N-Queens](leetcode/n-queens.cpp) · [Air Cownditioning II](USACO/contests/bronze/january-2023/air-cownditioning-II.cpp)
+
+### Complete Search — Iterative
+
+[Combination Lock](USACO/training-pages/combo/combo.cpp)
+
+### Greedy Algorithms
+
+[Mixing Milk](USACO/training-pages/milk/milk.cpp)
+
+### Sweep Line / Interval Coverage
+
+[Milking Cows](USACO/training-pages/milk2/milk2.cpp)
+
+### Suffix Maximums
+
+[Reverse a Permutation](practice/Reverse_A_Permutation.cpp)
+
+### Counting / Tracking Distinct Values
+
+[ICPC Balloons](practice/ICPC_Balloons.cpp)
+
+### Simulation
+
+[Friday the Thirteenth](USACO/training-pages/friday/friday.cpp)
+
+### Matrix Transformations
+
+[Transformations](USACO/training-pages/transform/transform.cpp)
+
+### Palindrome Checking
+
+[Palindromic Squares](USACO/training-pages/palsquare/palsquare.cpp)
+
+### Number Base Conversion
+
+[Dual Palindromes](USACO/training-pages/dualpal/dualpal.cpp)
