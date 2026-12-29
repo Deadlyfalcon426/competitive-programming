@@ -1,7 +1,6 @@
 #include <iostream>
 using namespace std;
-
-#define int long long
+using ll = long long;
 
 signed main() {
     // Fast I/O
